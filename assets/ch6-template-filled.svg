@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Pretendard Variable, system-ui, sans-serif">
+  <rect width="800" height="500" fill="#F4E5D9"/>
+  <text x="400" y="42" text-anchor="middle" font-size="20" font-weight="800" fill="#141414">4 공식 채워보기 — "신간 보도자료"</text>
+  <text x="400" y="68" text-anchor="middle" font-size="13" fill="#8E4A30" font-weight="600">한 메시지에 4 칸을 모두 채운 예시</text>
+
+  <!-- ROLE -->
+  <g transform="translate(80, 110)">
+    <rect width="300" height="150" rx="12" fill="#FFFFFF" stroke="#DA7756" stroke-width="2"/>
+    <rect width="300" height="32" rx="12" fill="#DA7756"/>
+    <rect y="16" width="300" height="16" fill="#DA7756"/>
+    <text x="20" y="22" font-size="13" font-weight="800" fill="#FFFFFF">ROLE</text>
+    <text x="280" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#FFFFFF" opacity="0.85">역할</text>
+    <text x="20" y="64" font-size="12" fill="#141414" font-weight="700">"당신은</text>
+    <text x="20" y="86" font-size="13" fill="#DA7756" font-weight="800">1인 출판사 마케터</text>
+    <text x="20" y="108" font-size="12" fill="#141414" font-weight="700">입니다."</text>
+  </g>
+
+  <!-- CONTEXT -->
+  <g transform="translate(420, 110)">
+    <rect width="300" height="150" rx="12" fill="#FFFFFF" stroke="#DA7756" stroke-width="2"/>
+    <rect width="300" height="32" rx="12" fill="#DA7756"/>
+    <rect y="16" width="300" height="16" fill="#DA7756"/>
+    <text x="20" y="22" font-size="13" font-weight="800" fill="#FFFFFF">CONTEXT</text>
+    <text x="280" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#FFFFFF" opacity="0.85">맥락</text>
+    <text x="20" y="60" font-size="11" fill="#141414">신간 "조용한 일상"</text>
+    <text x="20" y="80" font-size="11" fill="#141414">다음 주 출간.</text>
+    <text x="20" y="100" font-size="11" fill="#141414">독자: 30대 직장인.</text>
+    <text x="20" y="125" font-size="10" fill="#8E4A30" font-style="italic">톤: 따뜻하고 차분</text>
+  </g>
+
+  <!-- TASK -->
+  <g transform="translate(80, 290)">
+    <rect width="300" height="150" rx="12" fill="#FFFFFF" stroke="#DA7756" stroke-width="2"/>
+    <rect width="300" height="32" rx="12" fill="#DA7756"/>
+    <rect y="16" width="300" height="16" fill="#DA7756"/>
+    <text x="20" y="22" font-size="13" font-weight="800" fill="#FFFFFF">TASK</text>
+    <text x="280" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#FFFFFF" opacity="0.85">할 일</text>
+    <text x="20" y="60" font-size="11" fill="#141414">신간 보도자료 초안을</text>
+    <text x="20" y="80" font-size="11" fill="#141414">한 페이지 분량으로</text>
+    <text x="20" y="100" font-size="11" fill="#141414">작성해주세요.</text>
+  </g>
+
+  <!-- FORMAT (가장 중요) -->
+  <g transform="translate(420, 290)">
+    <rect width="300" height="150" rx="12" fill="#141414" stroke="#141414" stroke-width="3"/>
+    <rect width="300" height="32" rx="12" fill="#141414"/>
+    <rect y="16" width="300" height="16" fill="#141414"/>
+    <text x="20" y="22" font-size="13" font-weight="800" fill="#DA7756">FORMAT</text>
+    <text x="280" y="22" text-anchor="end" font-size="10" font-weight="600" fill="#F4E5D9">형태 · 가장 중요</text>
+    <text x="20" y="58" font-size="11" fill="#F4E5D9" font-weight="600">• 헤드라인 1줄</text>
+    <text x="20" y="78" font-size="11" fill="#F4E5D9" font-weight="600">• 본문 4문단</text>
+    <text x="20" y="98" font-size="11" fill="#F4E5D9" font-weight="600">• 인용 2줄</text>
+    <text x="20" y="125" font-size="10" fill="#DA7756" font-weight="700">→ 이대로 메일 발송</text>
+  </g>
+
+  <text x="400" y="478" text-anchor="middle" font-size="10" fill="#8E4A30" opacity="0.7">© 2026 COMMME · Claude Code 입문서 · Ch6</text>
+</svg>

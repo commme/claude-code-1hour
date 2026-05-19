@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets (필수)
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+
+# Build artifacts (없음 — wikidocs는 .md만 동기화)
+node_modules/
+build/
+dist/

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Pretendard Variable, system-ui, sans-serif">
+  <rect width="800" height="540" fill="#F4E5D9"/>
+  <text x="400" y="42" text-anchor="middle" font-size="20" font-weight="800" fill="#141414">바깥 세상과 연결하는 3 다리</text>
+  <text x="400" y="68" text-anchor="middle" font-size="13" fill="#8E4A30" font-weight="600">MCP · 플러그인 · 커넥터 — 진입 장벽 순서</value></text>
+
+  <!-- Claude 중앙 -->
+  <g transform="translate(50, 240)">
+    <rect width="160" height="100" rx="50" fill="#141414"/>
+    <text x="80" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#DA7756">CLAUDE</text>
+    <text x="80" y="62" text-anchor="middle" font-size="10" fill="#F4E5D9">내 컴퓨터 / 웹</text>
+    <text x="80" y="80" text-anchor="middle" font-size="9" fill="#F4E5D9" opacity="0.7">대화·파일·자동화</text>
+  </g>
+
+  <!-- 다리 1: MCP (위) -->
+  <g transform="translate(220, 110)">
+    <line x1="0" y1="180" x2="400" y2="60" stroke="#8E4A30" stroke-width="3" stroke-dasharray="6,4"/>
+    <rect x="160" y="105" width="120" height="40" rx="20" fill="#FFFFFF" stroke="#DA7756" stroke-width="2"/>
+    <text x="220" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#8E4A30">MCP</text>
+    <text x="220" y="160" text-anchor="middle" font-size="9" fill="#141414">설정 파일 직접 작성</text>
+    <text x="220" y="174" text-anchor="middle" font-size="9" fill="#8E4A30">★★★ 진입 장벽 높음</text>
+  </g>
+
+  <!-- 다리 2: 플러그인 (중간) -->
+  <g transform="translate(220, 260)">
+    <line x1="0" y1="20" x2="400" y2="20" stroke="#8E4A30" stroke-width="3"/>
+    <rect x="160" y="0" width="120" height="40" rx="20" fill="#FFFFFF" stroke="#DA7756" stroke-width="2"/>
+    <text x="220" y="23" text-anchor="middle" font-size="12" font-weight="800" fill="#8E4A30">PLUGIN</text>
+    <text x="220" y="60" text-anchor="middle" font-size="9" fill="#141414">마켓플레이스 설치</text>
+    <text x="220" y="74" text-anchor="middle" font-size="9" fill="#8E4A30">★★ 보통</text>
+  </g>
+
+  <!-- 다리 3: 커넥터 (아래·강조) -->
+  <g transform="translate(220, 410)">
+    <line x1="0" y1="-20" x2="400" y2="80" stroke="#DA7756" stroke-width="4"/>
+    <rect x="160" y="35" width="120" height="40" rx="20" fill="#DA7756"/>
+    <text x="220" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">CONNECTOR</text>
+    <text x="220" y="95" text-anchor="middle" font-size="10" fill="#141414" font-weight="800">클릭 한 번 ★ 비개발자 첫 시도</text>
+  </g>
+
+  <!-- 외부 서비스 (우) -->
+  <g transform="translate(620, 130)">
+    <rect width="140" height="50" rx="8" fill="#FFFFFF" stroke="#DA7756" stroke-width="1.5"/>
+    <text x="70" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="#141414">📝 Notion</text>
+    <text x="70" y="38" text-anchor="middle" font-size="9" fill="#8E4A30">페이지 읽기·쓰기</text>
+  </g>
+
+  <g transform="translate(620, 220)">
+    <rect width="140" height="50" rx="8" fill="#FFFFFF" stroke="#DA7756" stroke-width="1.5"/>
+    <text x="70" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="#141414">📂 Drive</text>
+    <text x="70" y="38" text-anchor="middle" font-size="9" fill="#8E4A30">파일 검색·읽기</text>
+  </g>
+
+  <g transform="translate(620, 310)">
+    <rect width="140" height="50" rx="8" fill="#FFFFFF" stroke="#DA7756" stroke-width="1.5"/>
+    <text x="70" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="#141414">📧 Gmail</text>
+    <text x="70" y="38" text-anchor="middle" font-size="9" fill="#8E4A30">메일 분류</text>
+  </g>
+
+  <g transform="translate(620, 400)">
+    <rect width="140" height="50" rx="8" fill="#141414"/>
+    <text x="70" y="20" text-anchor="middle" font-size="11" font-weight="700" fill="#DA7756">🐙 GitHub</text>
+    <text x="70" y="38" text-anchor="middle" font-size="9" fill="#F4E5D9">이슈·코드</text>
+  </g>
+
+  <!-- 가이드 라인 -->
+  <g transform="translate(60, 480)">
+    <text x="340" y="0" text-anchor="middle" font-size="11" font-weight="700" fill="#141414">비개발자 진입 순서:</text>
+    <text x="340" y="20" text-anchor="middle" font-size="12" font-weight="800" fill="#DA7756">커넥터 → 플러그인 → MCP</text>
+  </g>
+
+  <text x="400" y="525" text-anchor="middle" font-size="10" fill="#8E4A30" opacity="0.7">© 2026 COMMME · Claude Code 입문서 · Ch11</text>
+</svg>
